@@ -1,0 +1,13 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/resources/architecture_overview.md
+!**/src/main/resources/implementation_patterns.md
+!**/src/main/resources/class_diagram.md
+**/node_modules/
+**/dist/
+.env
+.DS_Store
+.idea/
+.vscode/
+*.iml
+*.log
